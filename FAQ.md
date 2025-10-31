@@ -1,7 +1,7 @@
 Frequently Asked Questions for the 7Rivers Banking Demo built on Snowflake Intelligence
 
 
-#Functional 
+# Functional 
 Q. Can I demo other use cases beyond what's described in the documentation?
 A. Yes, the demo data set contains a rich set of data and relationships that includes customer demographics, banking branches, credit cards, loans, and credit scores
 
@@ -12,7 +12,7 @@ Q. Snowflake Intelligence seems to treat percentages as decimals, is this a bug?
 A. Yes and no. The percentages in the data are stored as decimal fractions, but the Agent generates decimals when computing percentages. This confuses the agent sometimes with the result being percentages displayed as extremely small values (e.g., 50% formatted as 0.5%)
 
 
-#Technical
+# Technical
 
 Q. Is the relationship of marketing documents to products defined in a table?
 A. No, the relationships are semantically inferred by Cortex Agent
