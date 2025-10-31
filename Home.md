@@ -1,1 +1,1 @@
-Welcome to the banking-demo-7rivers wiki!
+Welcome to the Wiki for 7Rivers Snowflake Intelligence Banking Demo. 
