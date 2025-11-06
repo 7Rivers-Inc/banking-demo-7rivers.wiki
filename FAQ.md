@@ -5,6 +5,7 @@ Frequently Asked Questions for the 7Rivers Banking Demo built on Snowflake Intel
 Q. Can I demo other use cases beyond what's described in the documentation?
 
 A. Yes, the demo data set contains a rich set of data and relationships that includes customer demographics, banking branches, credit cards, loans, and credit scores
+
 -------------------------------
 
 Q. Not all checking and savings accounts have transactions, why is that?
